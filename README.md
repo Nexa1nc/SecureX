@@ -84,3 +84,6 @@ To declare compliance and integrate the SecureX specification badge into your re
 
 ```markdown
 [![SecureX Compliant](https://img.shields.io/badge/SecureX-Compliant-00C853?style=for-the-badge&logo=shield&logoColor=white)](https://github.com/Nexa1nc/SecureX)
+```
+License
+The SecureX Specification is released under the MIT License.
